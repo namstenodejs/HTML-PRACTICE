@@ -1,0 +1,48 @@
+/*h1{
+    color: red;
+}
+h2{
+    color:yellow;
+}*/
+/**{
+color: red;
+}*/
+/*#headingOne{
+    color:blue;
+}
+.myClass{
+    color:magenta;
+}
+button{
+    color:pink;
+    background-color: white;
+}
+body{
+    background-color: grey;
+}
+#box{
+    background-color: aqua;
+}*/
+/*.mypara{
+    text-align: center;
+}
+#headingOne{
+text-decoration: blue underline;
+}
+#headingTwo{
+    text-decoration: overline;
+}
+.myClass{
+    text-decoration: line-through;
+}*/
+/*.myClass{
+    font-family: arial;
+}*/
+#one{
+    font-size: 60px;
+}
+.line-height{
+    font-size: 25px;
+    line-height: 20px;
+    text-transform: capitalize;
+}
